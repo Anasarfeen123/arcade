@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Anas's Arcade</title>
+<meta name="description" content="Snake, Tetris, Brick Breaker and the Game of Life in your browser. Play them, or watch the bots."><meta property="og:title" content="Anas's Arcade"><meta property="og:description" content="Four games that play themselves until you take over.">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script></head><body data-at="home">
+<main id="home"><h1><canvas id="title" role="img" aria-label="Anas's Arcade"></canvas></h1><p>Four games, playing themselves until you take over. Pick one.</p><nav id="cabinets" aria-label="Games"></nav>
+<footer>Made by Anas Arfeen, first in Python and now for the browser. <a href="https://github.com/Anasarfeen123/arcade">See the code</a>.</footer></main>
+<main id="play" hidden><header><a href="#">All games</a><h1 id="name"></h1><div id="score" aria-live="off"></div></header>
+<div id="stage"><canvas id="board" tabindex="0" aria-label="Game board"></canvas><p id="message" role="status" hidden></p></div>
+<div id="pad" hidden><button type="button" data-key="left" aria-label="Left">◀</button><button type="button" data-key="up">Turn</button><button type="button" data-key="right" aria-label="Right">▶</button><button type="button" data-key="down">Faster</button><button type="button" data-key="drop">Drop</button></div>
+<div id="bar"><select id="mode"></select><button type="button" id="pause">Play</button><button type="button" id="again">Restart</button><span id="tools"></span><button type="button" id="sound" aria-pressed="false">Sound off</button></div><p id="how"></p></main>
+</body></html>
