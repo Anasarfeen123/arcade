@@ -1,10 +1,16 @@
+<div align="center">
+
 # Anas's Arcade
 
 Snake, Tetris, Brick Breaker and the Game of Life in your browser. They play themselves until you take over.
 
-**Play: https://anasarfeen123.github.io/arcade/**
+[![Play in your browser](https://img.shields.io/badge/Play%20in%20your%20browser-a84b00?style=for-the-badge)](https://anasarfeen123.github.io/arcade/)
+
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-59636e)](LICENSE)
 
 ![Four games side by side on a navy grid, each being played by its own bot, under the word ARCADE spelled in blocks](docs/screenshot.png)
+
+</div>
 
 I first wrote these in Python with Pygame. This version keeps their look and their quirks, works on phones, and gives every game a bot.
 
