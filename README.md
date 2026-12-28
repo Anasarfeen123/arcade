@@ -4,7 +4,7 @@
 
 Snake, Tetris, Brick Breaker and the Game of Life in your browser. They play themselves until you take over.
 
-[![Play in your browser](https://img.shields.io/badge/Play%20in%20your%20browser-a84b00?style=for-the-badge)](https://anasarfeen123.github.io/arcade/)
+[![Play in your browser](https://img.shields.io/badge/Play%20in%20your%20browser-a84b00?style=for-the-badge)](https://arcade.anasarfeen.dev/)
 
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-59636e)](LICENSE)
 
